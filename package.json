@@ -1,0 +1,39 @@
+{
+  "name": "doc-alchemy",
+  "version": "0.1.0",
+  "description": "AI-ready PDF alchemy: turn PDFs into Markdown, images, tables, formulas, and layout metadata.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "pdf",
+    "markdown",
+    "ocr",
+    "mineru",
+    "unpdf",
+    "document-ai",
+    "rag",
+    "layout-analysis"
+  ],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5",
+    "unpdf": "^1.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5"
+  }
+}
